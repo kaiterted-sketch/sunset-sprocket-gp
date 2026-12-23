@@ -1,6 +1,6 @@
 # Sunset Sprocket GP
 
-[![License: MIT](https://img.shields.io/github/license/kaiterted-sketch/sunset-sprocket-gp)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/kaiterted-sketch/sunset-sprocket-gp?style=flat)](https://github.com/kaiterted-sketch/sunset-sprocket-gp/stargazers) [![Last commit](https://img.shields.io/github/last-commit/kaiterted-sketch/sunset-sprocket-gp)](https://github.com/kaiterted-sketch/sunset-sprocket-gp/commits/main)
+[![make.fun bounty](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600) [![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/kaiterted-sketch/sunset-sprocket-gp/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600) [![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/kaiterted-sketch/sunset-sprocket-gp/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
 
 **Bounty:** [make.fun bounty — Best Kart Racer Game](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
 
